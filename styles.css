@@ -822,8 +822,12 @@ img {
 }
 
 .footer-licencia img {
+    display: inline-block;
     vertical-align: middle;
-    margin-bottom: 2px;
+    width: 80px;
+    height: auto;
+    margin: 5px 8px;
+    object-fit: contain;
 }
 
 .multimedia {
@@ -948,5 +952,82 @@ img {
     
     .precio {
         text-align: center;
+    }
+}
+
+/* ===== SLIDER AUTOMÁTICO CSS ===== */
+.slider-container {
+    width: 100%;
+    max-width: 500px;
+    overflow: hidden; /* Esto nos oculta lo que se sale del cuadro */
+    border-radius: 14px;
+    background: #f3f3f3;
+    padding: 0;
+}
+
+.slider-track {
+    display: flex;
+    width: 400%; /* 4 imágenes = 400% */
+    animation: slide 12s infinite cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.slider-track img {
+    width: 25%; /* Cada imagen ocupa 1/4 del track */
+    object-fit: contain;
+    padding: 20px;
+}
+
+/* Animación del slider */
+@keyframes slide {
+    0%, 20% { transform: translateX(0); }       /* Mostramos la 1 */
+    25%, 45% { transform: translateX(-25%); }   /* Mostramos la 2 */
+    50%, 70% { transform: translateX(-50%); }   /* Mostramos la 3 */
+    75%, 95% { transform: translateX(-75%); }   /* Mostramos la 4*/
+    100% { transform: translateX(0); }          /* Reinicia */
+}
+
+/* ===== ANIMACIONES DE ELEMENTOS ===== */
+
+/* 1. Animación de entrada para el Hero */
+.hero-contenido h1 {
+    animation: fadeInUp 1.2s ease-out forwards;
+}
+
+.hero-contenido p {
+    opacity: 0; /* Lo hacemos invisible al principio para que vaya apareciendo poco a poco con la animación */
+    animation: fadeInUp 1.2s ease-out 0.3s forwards; /* 0.3s de retraso */
+}
+
+.hero-contenido .boton-principal {
+    opacity: 0; /* Lo hacemos invisible al principio para que vaya apareciendo poco a poco con la animación */
+    animation: fadeInUp 1.2s ease-out 0.6s forwards; /* 0.6s de retraso */
+}
+
+/* Keyframes para el texto del Hero */
+/* Aquí hacemos que vaya apareciendo y que suba hacia arriba el texto principal */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 2. Animación de "latido" en el corazón de Favoritos */
+.carta-producto:hover .favorito svg {
+    animation: latido 0.8s infinite;
+    stroke: #e74c3c; /* Se pone rojo al hacer hover */
+    fill: #e74c3c;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3);
     }
 }
