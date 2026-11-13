@@ -1,0 +1,42 @@
+.multimedia {
+    padding: 60px 42px;
+    background: #171717;
+    color: #fff;
+    text-align: center;
+}
+
+.multimedia-contenido {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.multimedia h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.video-contenedor video {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    margin-bottom: 30px;
+}
+
+.audio-contenedor {
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+.audio-contenedor p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.audio-contenedor audio {
+    width: 100%;
+    max-width: 400px;
+}

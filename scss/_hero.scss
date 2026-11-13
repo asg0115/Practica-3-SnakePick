@@ -1,0 +1,89 @@
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 42px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.hero-contenido {
+    flex: 1 1 400px;
+}
+
+.hero-contenido h1 {
+    font-size: 44px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-contenido p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+    max-width: 480px;
+}
+
+.hero-imagen {
+    flex: 1 1 400px;
+    background: #f3f3f3;
+    border-radius: 14px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-imagen img {
+    max-height: 360px;
+    object-fit: contain;
+}
+
+.boton-principal {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #171717;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.2s;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.boton-principal:hover {
+    background: #333;
+}
+
+.slider-container {
+    width: 100%;
+    max-width: 500px;
+    overflow: hidden; /* Esto nos oculta lo que se sale del cuadro */
+    border-radius: 14px;
+    background: #f3f3f3;
+    padding: 0;
+}
+
+.slider-track {
+    display: flex;
+    width: 400%; /* 4 imágenes = 400% */
+    animation: slide 12s infinite cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.slider-track img {
+    width: 25%; /* Cada imagen ocupa 1/4 del track */
+    object-fit: contain;
+    padding: 20px;
+}
+
+@keyframes slide {
+    0%, 20% { transform: translateX(0); }       /* Mostramos la 1 */
+    25%, 45% { transform: translateX(-25%); }   /* Mostramos la 2 */
+    50%, 70% { transform: translateX(-50%); }   /* Mostramos la 3 */
+    75%, 95% { transform: translateX(-75%); }   /* Mostramos la 4*/
+    100% { transform: translateX(0); }          /* Reinicia */
+}

@@ -1,0 +1,39 @@
+.hero-contenido h1 {
+    animation: fadeInUp 1.2s ease-out forwards;
+}
+
+.hero-contenido p {
+    opacity: 0; /* Lo hacemos invisible al principio para que vaya apareciendo poco a poco con la animación */
+    animation: fadeInUp 1.2s ease-out 0.3s forwards; /* 0.3s de retraso */
+}
+
+.hero-contenido .boton-principal {
+    opacity: 0; /* Lo hacemos invisible al principio para que vaya apareciendo poco a poco con la animación */
+    animation: fadeInUp 1.2s ease-out 0.6s forwards; /* 0.6s de retraso */
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.carta-producto:hover .favorito svg {
+    animation: latido 0.8s infinite;
+    stroke: #e74c3c; /* Se pone rojo al hacer hover */
+    fill: #e74c3c;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3);
+    }
+}

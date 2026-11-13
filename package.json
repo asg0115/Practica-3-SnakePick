@@ -1,0 +1,25 @@
+{
+  "name": "practica-3-creacion-pagina-web",
+  "version": "1.0.0",
+  "description": "Práctica SnakePick",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass scss/main.scss styles.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asg0115/Practica-3-SnakePick.git"
+  },
+  "keywords": [],
+  "author": "Antonio Serrano Gómez",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/asg0115/Practica-3-SnakePick/issues"
+  },
+  "homepage": "https://github.com/asg0115/Practica-3-SnakePick#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "sass": "^1.108.2"
+  }
+}

@@ -1,0 +1,169 @@
+.modal-login {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.modal-login:target {
+    display: flex;
+}
+
+.login-contenido {
+    position: relative;
+    width: 360px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+}
+
+.cerrar-login {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: #171717;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.login-logo {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+}
+
+.login-etiqueta {
+    text-align: center;
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.login-contenido h2 {
+    text-align: center;
+    margin: 8px 0;
+}
+
+.login-descripcion {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.campo-login {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo-login label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.campo-login input {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.boton-login {
+    display: block;
+    padding: 12px;
+    background-color: #171717;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.boton-login:hover {
+    background-color: #444;
+}
+
+.login-registro {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 12px;
+    color: #777;
+}
+
+.login-registro a {
+    color: #171717;
+    font-weight: 600;
+}
+
+.contacto {
+    padding: 60px 42px;
+    background: #fafafa;
+    border-top: 1px solid #ececec;
+}
+
+.contacto-contenido {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.contacto h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.contacto > .contacto-contenido > p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    background: #fff;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.formulario-contacto .boton-principal {
+    align-self: flex-start;
+    margin-top: 8px;
+}

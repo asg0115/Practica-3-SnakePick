@@ -1,0 +1,16 @@
+// 1. Variables propias
+@import "variables";
+
+// 2. Bootstrap
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// 3. Tus estilos
+@import "base";
+// @import "header";
+@import "hero";
+@import "productos";
+@import "forms";
+@import "footer";
+@import "multimedia";
+@import "animations";
+@import "responsive";

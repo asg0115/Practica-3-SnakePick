@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>SnakePick</title>
+</head>
+<body>
+    <main class="container py-5">
+        <div class="row g-5">
+            <!-- Formulario de Pago -->
+            <div class="col-md-7 col-lg-8">
+                <h3 class="mb-4 fw-bold">Finalizar Compra</h3>
+                <form class="needs-validation">
+                    <h5 clasrs="mb-3 text-muted">1. Dirección de envío</h5>
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control" placeholder="Antonio" required>
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label">Apellidos</label>
+                            <input type="text" class="form-control" placeholder="Serrano" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Dirección completa</label>
+                            <input type="text" class="form-control" placeholder="Calle, número, piso..." required>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label">Ciudad</label>
+                            <input type="text" class="form-control" placeholder="Madrid" required>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Código Postal</label>
+                            <input type="text" class="form-control" placeholder="28001" required>
+                        </div>
+                    </div>
+
+                    <h5 class="mb-3 text-muted mt-5">2. Método de Pago</h5>
+                    <div class="row gy-3 mb-4">
+                        <div class="col-md-12">
+                            <label class="form-label">Nombre en la tarjeta</label>
+                            <input type="text" class="form-control" placeholder="Antonio Serrano" required>
+                        </div>
+                        <div class="col-md-12">
+                            <label class="form-label">Número de tarjeta</label>
+                            <input type="text" class="form-control" placeholder="0000 0000 0000 0000" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Fecha de caducidad</label>
+                            <input type="text" class="form-control" placeholder="MM/YY" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">CVV</label>
+                            <input type="text" class="form-control" placeholder="123" required>
+                        </div>
+                    </div>
+
+                    <hr class="my-4">
+                    
+                    <!-- Botón de pagar que abre el modal -->
+                    <button type="button" class="btn btn-dark btn-lg w-100 rounded-pill py-3 fs-4" data-bs-toggle="modal" data-bs-target="#modalAviso">
+                        Pagar 150,00 €
+                    </button>
+                </form>
+            </div>
+
+            <!-- Resumen del Carrito -->
+            <div class="col-md-5 col-lg-4">
+                <div class="card bg-light border-0 p-4 rounded-4 shadow-sm" style="position: sticky; top: 100px;">
+                    <h4 class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-dark fw-bold">Tu pedido</span>
+                        <span class="badge bg-dark rounded-pill">1</span>
+                    </h4>
+                    <ul class="list-group list-group-flush mb-3">
+                        <li class="list-group-item bg-transparent d-flex justify-content-between lh-sm py-3">
+                            <div>
+                                <h6 class="my-0 fw-bold">Air Force 1 Edición 2026</h6>
+                                <small class="text-muted">Talla 42</small>
+                            </div>
+                            <span class="text-muted fw-bold">150,00 €</span>
+                        </li>
+                    </ul>
+                    <div class="d-flex justify-content-between fs-4 fw-bold border-top pt-3">
+                        <span>Total:</span> 
+                        <span>150,00 €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
