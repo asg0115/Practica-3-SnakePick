@@ -6,86 +6,120 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="styles.css">
-    <title>SnakePick</title>
+    <title>SnakePick — Pago Seguro</title>
 </head>
-<body>
+<body class="bg-light">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <img src="./img/Logotipo geométrico SNEAKPICK en negro.png" alt="SnakePick" width="150">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3">
+            <li class="nav-item"><a class="nav-link text-dark fw-medium" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fw-medium" href="desktop1.html">Tienda</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fw-medium" href="nueva-coleccion.html">Nueva Colección</a></li>
+            <li class="nav-item"><a class="nav-link text-dark fw-medium" href="index.html#contacto">Contacto</a></li>
+          </ul>
+          <div class="d-flex gap-3 align-items-center">
+            <a href="login.html" class="text-dark text-decoration-none fw-medium">Iniciar Sesión</a>
+            <a href="registro.html" class="btn btn-dark rounded-pill px-4">Registrarse</a>
+            <a href="desktop3.html" class="text-dark text-decoration-none fs-5">🛒</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CONTENIDO PÁGINA DE PAGO -->
     <main class="container py-5">
         <div class="row g-5">
+            
             <!-- Formulario de Pago -->
             <div class="col-md-7 col-lg-8">
                 <h3 class="mb-4 fw-bold">Finalizar Compra</h3>
-                <form class="needs-validation">
-                    <h5 clasrs="mb-3 text-muted">1. Dirección de envío</h5>
+                <form class="needs-validation" novalidate>
+                    
+                    <h5 class="mb-3 text-secondary">1. Datos de Envío</h5>
                     <div class="row g-3 mb-4">
                         <div class="col-sm-6">
-                            <label class="form-label">Nombre</label>
+                            <label class="form-label fw-medium">Nombre</label>
                             <input type="text" class="form-control" placeholder="Antonio" required>
                         </div>
                         <div class="col-sm-6">
-                            <label class="form-label">Apellidos</label>
+                            <label class="form-label fw-medium">Apellidos</label>
                             <input type="text" class="form-control" placeholder="Serrano" required>
                         </div>
                         <div class="col-12">
-                            <label class="form-label">Dirección completa</label>
-                            <input type="text" class="form-control" placeholder="Calle, número, piso..." required>
+                            <label class="form-label fw-medium">Dirección completa</label>
+                            <input type="text" class="form-control" placeholder="Calle Mayor, 1, 2ºB" required>
                         </div>
                         <div class="col-md-5">
-                            <label class="form-label">Ciudad</label>
+                            <label class="form-label fw-medium">Ciudad</label>
                             <input type="text" class="form-control" placeholder="Madrid" required>
                         </div>
                         <div class="col-md-4">
-                            <label class="form-label">Código Postal</label>
+                            <label class="form-label fw-medium">Código Postal</label>
                             <input type="text" class="form-control" placeholder="28001" required>
                         </div>
                     </div>
 
-                    <h5 class="mb-3 text-muted mt-5">2. Método de Pago</h5>
+                    <h5 class="mb-3 text-secondary mt-5">2. Método de Pago</h5>
                     <div class="row gy-3 mb-4">
                         <div class="col-md-12">
-                            <label class="form-label">Nombre en la tarjeta</label>
+                            <label class="form-label fw-medium">Nombre en la tarjeta</label>
                             <input type="text" class="form-control" placeholder="Antonio Serrano" required>
                         </div>
                         <div class="col-md-12">
-                            <label class="form-label">Número de tarjeta</label>
+                            <label class="form-label fw-medium">Número de tarjeta</label>
                             <input type="text" class="form-control" placeholder="0000 0000 0000 0000" required>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label">Fecha de caducidad</label>
+                            <label class="form-label fw-medium">Fecha de caducidad</label>
                             <input type="text" class="form-control" placeholder="MM/YY" required>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label">CVV</label>
+                            <label class="form-label fw-medium">CVV</label>
                             <input type="text" class="form-control" placeholder="123" required>
                         </div>
                     </div>
 
                     <hr class="my-4">
                     
-                    <!-- Botón de pagar que abre el modal -->
-                    <button type="button" class="btn btn-dark btn-lg w-100 rounded-pill py-3 fs-4" data-bs-toggle="modal" data-bs-target="#modalAviso">
+                    <!-- Botón de pagar que abre el MODAL -->
+                    <button type="button" class="btn btn-dark btn-lg w-100 rounded-pill py-3 fs-4 fw-bold" data-bs-toggle="modal" data-bs-target="#modalAviso">
                         Pagar 150,00 €
                     </button>
                 </form>
             </div>
 
-            <!-- Resumen del Carrito -->
+            <!-- Resumen del Pedido -->
             <div class="col-md-5 col-lg-4">
-                <div class="card bg-light border-0 p-4 rounded-4 shadow-sm" style="position: sticky; top: 100px;">
+                <div class="card bg-white border-0 p-4 rounded-4 shadow-sm" style="position: sticky; top: 100px;">
                     <h4 class="d-flex justify-content-between align-items-center mb-3">
                         <span class="text-dark fw-bold">Tu pedido</span>
                         <span class="badge bg-dark rounded-pill">1</span>
                     </h4>
                     <ul class="list-group list-group-flush mb-3">
-                        <li class="list-group-item bg-transparent d-flex justify-content-between lh-sm py-3">
+                        <li class="list-group-item bg-transparent d-flex justify-content-between lh-sm py-3 px-0">
                             <div>
-                                <h6 class="my-0 fw-bold">Air Force 1 Edición 2026</h6>
-                                <small class="text-muted">Talla 42</small>
+                                <h6 class="my-0 fw-bold">Air Force 1 2026</h6>
+                                <small class="text-muted">Talla 42 · Color Blanco</small>
                             </div>
-                            <span class="text-muted fw-bold">150,00 €</span>
+                            <span class="text-dark fw-bold">150,00 €</span>
                         </li>
                     </ul>
-                    <div class="d-flex justify-content-between fs-4 fw-bold border-top pt-3">
+                    <div class="d-flex justify-content-between border-top pt-3 mt-2">
+                        <span class="text-muted">Envío</span> 
+                        <span class="text-success fw-bold">Gratis</span>
+                    </div>
+                    <div class="d-flex justify-content-between fs-4 fw-bold mt-3 border-top pt-3">
                         <span>Total:</span> 
                         <span>150,00 €</span>
                     </div>
@@ -93,5 +127,25 @@
             </div>
         </div>
     </main>
+
+    <!-- MODAL DE COMPRA (Bootstrap) -->
+    <div class="modal fade" id="modalAviso" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4">
+                <div class="modal-header border-0 pb-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <div class="display-1 mb-3">🎉</div>
+                    <h3 class="fw-bold mb-3">¡Pedido Confirmado!</h3>
+                    <p class="fs-5 text-muted">Tu compra de <strong>150,00 €</strong> se ha procesado correctamente. Recibirás un correo con los detalles del envío.</p>
+                    <a href="index.html" class="btn btn-dark rounded-pill px-5 py-2 mt-3">Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT DE BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
