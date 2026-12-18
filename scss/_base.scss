@@ -25,3 +25,19 @@ img {
     width: 24px;
     height: 24px;
 }
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    left: 16px;
+    top: 16px;
+    background: #171717;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+}

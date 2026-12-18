@@ -87,3 +87,26 @@
     75%, 95% { transform: translateX(-75%); }   /* Mostramos la 4*/
     100% { transform: translateX(0); }          /* Reinicia */
 }
+
+.boton-pausa {
+    display: block;
+    margin: 12px auto 0;
+    padding: 8px 18px;
+    border: 1px solid #171717;
+    border-radius: 50px;
+    background: #fff;
+    color: #171717;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.boton-pausa:hover {
+    background: #171717;
+    color: #fff;
+}
+
+.hero-imagen {
+    flex-direction: column;
+    align-items: center;
+}

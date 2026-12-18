@@ -11,14 +11,15 @@
     <title>SnakePick — Inicio</title>
 </head>
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
     <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
         <div class="container-fluid px-4">
             <!-- El logo -->
             <a class="navbar-brand fw-bold" href="index.html">
-            <img src="./img/Logotipo geométrico SNEAKPICK en negro.png" alt="SnakePick" width="150">
+            <img src="./img/logotipo-sneakpick-negro.png" alt="SnakePick" width="150">
             </a>
             
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
             <span class="navbar-toggler-icon"></span>
             </button>
             <!-- Enlaces -->
@@ -28,7 +29,7 @@
                 <li class="nav-item"><a class="nav-link text-dark fw-medium" href="desktop1.html">Tienda</a></li>
                 <!-- Enlace a la nueva página que crearemos luego -->
                 <li class="nav-item"><a class="nav-link text-dark fw-medium" href="nueva-coleccion.html">Nueva Colección</a></li>
-                <li class="nav-item"><a class="nav-link text-dark fw-medium" href="index.html">Contacto</a></li>
+                <li class="nav-item"><a class="nav-link text-dark fw-medium" href="index.html#contacto">Contacto</a></li>
             </ul>
             <div class="d-flex gap-3 align-items-center">
                 <!-- Enlaces para las nuevas páginas de login y registro -->
@@ -40,27 +41,31 @@
         </div>
     </nav>
 
+    <main id="contenido">
     <section class="hero">
         <div class="hero-contenido">
             <h1>Las sneakers más exclusivas, al alcance de tus pies.</h1>
             <p>Descubre ediciones limitadas y colaboraciones que marcan tendencia. Calidad, estilo y autenticidad en cada par.</p>
             <a href="desktop1.html" class="boton-principal">Explorar la tienda</a>
         </div>
-                <div class="hero-imagen slider-container">
+                <div class="hero-imagen">
+                <div class="slider-container">
             <div class="slider-track">
                 <!-- Primer bloque de 6 imágenes -->
-                <img src="./img/Zapatillas blancas AF1 en pareja.png" alt="Air Force 1">
-                <img src="./img/Zapatillas Nike Air Retro en Beige Taupe.png" alt="Travis Scott">
-                <img src="./img/Par de zapatillas negras con logos bordados.png" alt="Travis Scott Negras">
-                <img src="./img/Zapatillas Louis Vuitton en estudio oscuro.png" alt="LV Trainer">
-                <img src="./img/Zapatillas premium en blanco y gris.png" alt="Air Jordan Dior">
-                <img src="./img/Zapatillas rojas y blancas de lujo.png" alt="Nike x LV">
-                <img src="./img/Zapatillas Nike Air Retro en Beige Taupe.png" alt="Travis Scott">
-                <img src="./img/Par de zapatillas negras con logos bordados.png" alt="Travis Scott Negras">
-                <img src="./img/Zapatillas Louis Vuitton en estudio oscuro.png" alt="LV Trainer">
-                <img src="./img/Zapatillas premium en blanco y gris.png" alt="Air Jordan Dior">
-                <img src="./img/Zapatillas rojas y blancas de lujo.png" alt="Nike x LV">
+                <img src="./img/zapatillas-af1-blancas-pareja.png" alt="Air Force 1">
+                <img src="./img/zapatillas-nike-air-retro-beige.png" alt="Travis Scott">
+                <img src="./img/zapatillas-negras-logos-bordados.png" alt="Travis Scott Negras">
+                <img src="./img/zapatillas-louis-vuitton-estudio-oscuro.png" alt="LV Trainer">
+                <img src="./img/zapatillas-premium-blanco-gris.png" alt="Air Jordan Dior">
+                <img src="./img/zapatillas-rojas-blancas-lujo.png" alt="Nike x LV">
+                <img src="./img/zapatillas-nike-air-retro-beige.png" alt="Travis Scott">
+                <img src="./img/zapatillas-negras-logos-bordados.png" alt="Travis Scott Negras">
+                <img src="./img/zapatillas-louis-vuitton-estudio-oscuro.png" alt="LV Trainer">
+                <img src="./img/zapatillas-premium-blanco-gris.png" alt="Air Jordan Dior">
+                <img src="./img/zapatillas-rojas-blancas-lujo.png" alt="Nike x LV">
             </div>
+                </div>
+                <button type="button" class="boton-pausa">Pausar carrusel</button>
         </div>
     </section>
 
@@ -73,10 +78,10 @@
                 </button>
                 <a href="desktop2.html" class="enlace-producto">
                     <div class="imagen-producto">
-                        <img src="./img/Zapatillas blancas AF1 en pareja.png" alt="Air Force 1 Blancas">
+                        <img src="./img/zapatillas-af1-blancas-pareja.png" alt="Air Force 1 Blancas">
                     </div>
                     <div class="info-producto">
-                        <p class="nombre-producto">Air Force 1 Blancas</p>
+                        <h3 class="nombre-producto">Air Force 1 Blancas</h3>
                         <p class="precio-producto">Desde 120,00 €</p>
                         <span class="flecha-producto"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></span>
                     </div>
@@ -89,10 +94,10 @@
                 </button>
                 <a href="desktop2.html" class="enlace-producto">
                     <div class="imagen-producto">
-                        <img src="./img/Zapatillas Nike Air Retro en Beige Taupe.png" alt="Travis Scott">
+                        <img src="./img/zapatillas-nike-air-retro-beige.png" alt="Travis Scott">
                     </div>
                     <div class="info-producto">
-                        <p class="nombre-producto">Travis Scott x 1 Retro Low</p>
+                        <h3 class="nombre-producto">Travis Scott x 1 Retro Low</h3>
                         <p class="precio-producto">Desde 1.700,00 €</p>
                         <span class="flecha-producto"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></span>
                     </div>
@@ -105,10 +110,10 @@
                 </button>
                 <a href="desktop2.html" class="enlace-producto">
                     <div class="imagen-producto">
-                        <img src="./img/Zapatillas Louis Vuitton en estudio oscuro.png" alt="LV Trainer">
+                        <img src="./img/zapatillas-louis-vuitton-estudio-oscuro.png" alt="LV Trainer">
                     </div>
                     <div class="info-producto">
-                        <p class="nombre-producto">Zapatilla LV Trainer</p>
+                        <h3 class="nombre-producto">Zapatilla LV Trainer</h3>
                         <p class="precio-producto">Desde 1.090,00 €</p>
                         <span class="flecha-producto"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></span>
                     </div>
@@ -122,15 +127,15 @@
             <h2>Vive la experiencia SnakePick</h2>
             
             <div class="video-contenedor">
-                <video controls poster="./img/Zapatillas blancas AF1 en pareja.png">
+                <video controls poster="./img/zapatillas-af1-blancas-pareja.png">
                     <source src="./media/video_zapatillas_af1.mp4" type="video/mp4">
                     Tu navegador no soporta la etiqueta de vídeo.
                 </video>
             </div>
 
             <div class="audio-contenedor">
-                <p> Ponle banda sonora a tu visita:</p>
-                <audio controls loop>
+                <p id="descripcion-audio">Ponle banda sonora a tu visita: música de fondo opcional (tema de Star Wars).</p>
+                <audio controls loop aria-describedby="descripcion-audio">
                     <source src="./media/musica_star_wars.mp3" type="audio/mpeg">
                     Tu navegador no soporta la etiqueta de audio.
                 </audio>
@@ -169,20 +174,22 @@
         </div>
     </section>
 
+    </main>
+
     <footer class="footer">
         <div class="footer-contenido">
             <div class="footer-col">
-                <h4>SnakePick</h4>
+                <h3 class="h4">SnakePick</h3>
                 <p>Las mejores sneakers del mercado, seleccionadas para ti.</p>
             </div>
             <div class="footer-col">
-                <h4>Tienda</h4>
+                <h3 class="h4">Tienda</h3>
                 <a href="index.html">Inicio</a>
                 <a href="desktop1.html">Catálogo</a>
                 <a href="desktop3.html">Mi bolsa</a>
             </div>
             <div class="footer-col">
-                <h4>Ayuda</h4>
+                <h3 class="h4">Ayuda</h3>
                 <a href="index.html#contacto">Contacto</a>
                 <a href="#">Envíos</a>
                 <a href="#">Devoluciones</a>
@@ -203,7 +210,7 @@
     <div class="modal-login" id="modalLogin">
         <div class="login-contenido">
             <a href="#" class="cerrar-login" aria-label="Cerrar">×</a>
-            <img src="./img/logotipo SP.png" alt="SnakePick" class="login-logo">
+            <img src="./img/logotipo-sp.png" alt="SnakePick" class="login-logo">
             <p class="login-etiqueta">BIENVENIDO DE NUEVO</p>
             <h2>Inicia sesión</h2>
             <p class="login-descripcion">Accede a tu cuenta de SnakePick.</p>
@@ -227,7 +234,7 @@
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title">¡Aviso de SnakePick!</h5>
+                <h2 class="modal-title h5">¡Aviso de SnakePick!</h2>
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body text-center py-4">
@@ -242,5 +249,25 @@
 
     <!-- SCRIPT DE BOOTSTRAP (Obligatorio para que funcione el menú móvil y el modal) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function () {
+            const botonPausa = document.querySelector('.boton-pausa');
+            const pista = document.querySelector('.slider-track');
+            const reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+            function pausar(pausado) {
+                pista.style.animationPlayState = pausado ? 'paused' : 'running';
+                botonPausa.textContent = pausado ? 'Reanudar carrusel' : 'Pausar carrusel';
+            }
+
+            botonPausa.addEventListener('click', function () {
+                pausar(pista.style.animationPlayState !== 'paused');
+            });
+
+            if (reducirMovimiento.matches) {
+                pausar(true);
+            }
+        })();
+    </script>
 </body>
 </html>

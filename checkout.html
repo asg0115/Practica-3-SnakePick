@@ -11,14 +11,15 @@
     <title>SnakePick — Pago Seguro</title>
 </head>
 <body class="bg-light">
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
       <div class="container-fluid px-4">
         <a class="navbar-brand fw-bold" href="index.html">
-          <img src="./img/Logotipo geométrico SNEAKPICK en negro.png" alt="SnakePick" width="150">
+          <img src="./img/logotipo-sneakpick-negro.png" alt="SnakePick" width="150">
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
@@ -38,62 +39,71 @@
     </nav>
 
     <!-- CONTENIDO PÁGINA DE PAGO -->
-    <main class="container py-5">
+    <main id="contenido" class="container py-5">
         <div class="row g-5">
-            
+
             <!-- Formulario de Pago -->
             <div class="col-md-7 col-lg-8">
-                <h3 class="mb-4 fw-bold">Finalizar Compra</h3>
-                <form class="needs-validation" novalidate>
-                    
-                    <h5 class="mb-3 text-secondary">1. Datos de Envío</h5>
+                <h1 class="mb-4 fw-bold h3">Finalizar Compra</h1>
+                <form id="formularioPago" class="needs-validation" novalidate>
+
+                    <h2 class="mb-3 h5 text-dark">1. Datos de Envío</h2>
                     <div class="row g-3 mb-4">
                         <div class="col-sm-6">
-                            <label class="form-label fw-medium">Nombre</label>
-                            <input type="text" class="form-control" placeholder="Antonio" required>
+                            <label for="envio-nombre" class="form-label fw-medium">Nombre</label>
+                            <input type="text" id="envio-nombre" name="nombre" class="form-control" placeholder="Antonio" autocomplete="given-name" required>
+                            <div class="invalid-feedback">Introduce tu nombre.</div>
                         </div>
                         <div class="col-sm-6">
-                            <label class="form-label fw-medium">Apellidos</label>
-                            <input type="text" class="form-control" placeholder="Serrano" required>
+                            <label for="envio-apellidos" class="form-label fw-medium">Apellidos</label>
+                            <input type="text" id="envio-apellidos" name="apellidos" class="form-control" placeholder="Serrano" autocomplete="family-name" required>
+                            <div class="invalid-feedback">Introduce tus apellidos.</div>
                         </div>
                         <div class="col-12">
-                            <label class="form-label fw-medium">Dirección completa</label>
-                            <input type="text" class="form-control" placeholder="Calle Mayor, 1, 2ºB" required>
+                            <label for="envio-direccion" class="form-label fw-medium">Dirección completa</label>
+                            <input type="text" id="envio-direccion" name="direccion" class="form-control" placeholder="Calle Mayor, 1, 2ºB" autocomplete="street-address" required>
+                            <div class="invalid-feedback">Introduce tu dirección.</div>
                         </div>
                         <div class="col-md-5">
-                            <label class="form-label fw-medium">Ciudad</label>
-                            <input type="text" class="form-control" placeholder="Madrid" required>
+                            <label for="envio-ciudad" class="form-label fw-medium">Ciudad</label>
+                            <input type="text" id="envio-ciudad" name="ciudad" class="form-control" placeholder="Madrid" autocomplete="address-level2" required>
+                            <div class="invalid-feedback">Introduce tu ciudad.</div>
                         </div>
                         <div class="col-md-4">
-                            <label class="form-label fw-medium">Código Postal</label>
-                            <input type="text" class="form-control" placeholder="28001" required>
+                            <label for="envio-cp" class="form-label fw-medium">Código Postal</label>
+                            <input type="text" id="envio-cp" name="cp" class="form-control" placeholder="28001" inputmode="numeric" autocomplete="postal-code" required>
+                            <div class="invalid-feedback">Introduce un código postal válido.</div>
                         </div>
                     </div>
 
-                    <h5 class="mb-3 text-secondary mt-5">2. Método de Pago</h5>
+                    <h2 class="mb-3 h5 text-dark mt-5">2. Método de Pago</h2>
                     <div class="row gy-3 mb-4">
                         <div class="col-md-12">
-                            <label class="form-label fw-medium">Nombre en la tarjeta</label>
-                            <input type="text" class="form-control" placeholder="Antonio Serrano" required>
+                            <label for="pago-titular" class="form-label fw-medium">Nombre en la tarjeta</label>
+                            <input type="text" id="pago-titular" name="titular" class="form-control" placeholder="Antonio Serrano" autocomplete="cc-name" required>
+                            <div class="invalid-feedback">Introduce el nombre que aparece en la tarjeta.</div>
                         </div>
                         <div class="col-md-12">
-                            <label class="form-label fw-medium">Número de tarjeta</label>
-                            <input type="text" class="form-control" placeholder="0000 0000 0000 0000" required>
+                            <label for="pago-numero" class="form-label fw-medium">Número de tarjeta</label>
+                            <input type="text" id="pago-numero" name="numero" class="form-control" placeholder="0000 0000 0000 0000" inputmode="numeric" autocomplete="cc-number" required>
+                            <div class="invalid-feedback">Introduce un número de tarjeta válido.</div>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label fw-medium">Fecha de caducidad</label>
-                            <input type="text" class="form-control" placeholder="MM/YY" required>
+                            <label for="pago-caducidad" class="form-label fw-medium">Fecha de caducidad</label>
+                            <input type="text" id="pago-caducidad" name="caducidad" class="form-control" placeholder="MM/AA" inputmode="numeric" autocomplete="cc-exp" required>
+                            <div class="invalid-feedback">Introduce la fecha de caducidad (MM/AA).</div>
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label fw-medium">CVV</label>
-                            <input type="text" class="form-control" placeholder="123" required>
+                            <label for="pago-cvv" class="form-label fw-medium">CVV</label>
+                            <input type="text" id="pago-cvv" name="cvv" class="form-control" placeholder="123" inputmode="numeric" autocomplete="cc-csc" required>
+                            <div class="invalid-feedback">Introduce el código CVV de 3 o 4 cifras.</div>
                         </div>
                     </div>
 
                     <hr class="my-4">
-                    
-                    <!-- Botón de pagar que abre el MODAL -->
-                    <button type="button" class="btn btn-dark btn-lg w-100 rounded-pill py-3 fs-4 fw-bold" data-bs-toggle="modal" data-bs-target="#modalAviso">
+
+                    <!-- El envío del formulario lo gestiona el script al final de la página -->
+                    <button type="submit" class="btn btn-dark btn-lg w-100 rounded-pill py-3 fs-4 fw-bold">
                         Pagar 150,00 €
                     </button>
                 </form>
@@ -102,25 +112,25 @@
             <!-- Resumen del Pedido -->
             <div class="col-md-5 col-lg-4">
                 <div class="card bg-white border-0 p-4 rounded-4 shadow-sm" style="position: sticky; top: 100px;">
-                    <h4 class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="d-flex justify-content-between align-items-center mb-3 h4">
                         <span class="text-dark fw-bold">Tu pedido</span>
                         <span class="badge bg-dark rounded-pill">1</span>
-                    </h4>
+                    </h2>
                     <ul class="list-group list-group-flush mb-3">
                         <li class="list-group-item bg-transparent d-flex justify-content-between lh-sm py-3 px-0">
                             <div>
-                                <h6 class="my-0 fw-bold">Air Force 1 2026</h6>
+                                <h3 class="my-0 fw-bold h6">Air Force 1 2026</h3>
                                 <small class="text-muted">Talla 42 · Color Blanco</small>
                             </div>
                             <span class="text-dark fw-bold">150,00 €</span>
                         </li>
                     </ul>
                     <div class="d-flex justify-content-between border-top pt-3 mt-2">
-                        <span class="text-muted">Envío</span> 
+                        <span class="text-muted">Envío</span>
                         <span class="text-success fw-bold">Gratis</span>
                     </div>
                     <div class="d-flex justify-content-between fs-4 fw-bold mt-3 border-top pt-3">
-                        <span>Total:</span> 
+                        <span>Total:</span>
                         <span>150,00 €</span>
                     </div>
                 </div>
@@ -147,5 +157,21 @@
 
     <!-- SCRIPT DE BOOTSTRAP -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Validación del formulario: muestra los mensajes de error y abre el modal solo si todo es válido -->
+    <script>
+        (function () {
+            const formularioPago = document.getElementById('formularioPago');
+            const modalCompra = new bootstrap.Modal(document.getElementById('modalAviso'));
+
+            formularioPago.addEventListener('submit', function (evento) {
+                evento.preventDefault();
+                formularioPago.classList.add('was-validated');
+                if (formularioPago.checkValidity()) {
+                    modalCompra.show();
+                }
+            });
+        })();
+    </script>
 </body>
 </html>
